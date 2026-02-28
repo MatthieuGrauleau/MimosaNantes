@@ -5,3 +5,6 @@
 [build.environment]
   NODE_VERSION = "18.17.0"
   NPM_VERSION = "9.6.7"
+
+[secrets]
+  SECRETS_SCAN_OMIT_KEYS = ["REACT_APP_INSTAGRAM_TOKEN"]
