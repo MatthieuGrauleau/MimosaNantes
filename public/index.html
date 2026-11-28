@@ -2,23 +2,94 @@
 <html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="./logo.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#B0714B" />
+
+    <!-- SEO : présent dans le HTML de départ pour être lu même sans JavaScript
+         (Google, Bing, aperçus Facebook / WhatsApp / Instagram) -->
+    <title>Mimosa – Brunch à Nantes centre &amp; pâtisseries maison</title>
     <meta
       name="description"
-      content="Restaurant brunch Mimosa à Nantes - Produits frais et locaux"
+      content="Brunch fait maison à Nantes, 2 bis rue Fénelon (tram Commerce) : produits frais et locaux, pâtisseries créatives. Ouvert 7j/7 de 11h30 à 15h. Réservez en ligne !"
     />
-    <link rel="apple-touch-icon" href="./logo.png" />
+    <link rel="canonical" href="https://mimosanantes.netlify.app/" />
+    <meta name="geo.region" content="FR-44" />
+    <meta name="geo.placename" content="Nantes" />
+    <meta name="geo.position" content="47.217151;-1.554026" />
+    <meta name="ICBM" content="47.217151, -1.554026" />
+
+    <!-- Aperçus réseaux sociaux -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:site_name" content="Mimosa Nantes" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:url" content="https://mimosanantes.netlify.app/" />
+    <meta property="og:title" content="Mimosa – Brunch à Nantes centre &amp; pâtisseries maison" />
+    <meta property="og:description" content="Brunch fait maison et pâtisseries créatives, rue Fénelon à Nantes. Ouvert 7j/7 de 11h30 à 15h." />
+    <meta property="og:image" content="https://mimosanantes.netlify.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Pâtisseries maison de Mimosa, brunch à Nantes" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mimosa – Brunch à Nantes centre &amp; pâtisseries maison" />
+    <meta name="twitter:description" content="Brunch fait maison et pâtisseries créatives, rue Fénelon à Nantes. Ouvert 7j/7." />
+    <meta name="twitter:image" content="https://mimosanantes.netlify.app/og-image.jpg" />
+
+    <link rel="icon" href="%PUBLIC_URL%/logo.png" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-    
-    <!-- Preload uniquement de l'image critique -->
-    <link rel="preload" as="image" href="/static/media/slidertest.jpg" fetchpriority="high" />
-    
-    <title>Mimosa - Restaurant Brunch à Nantes</title>
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lustria&family=Montserrat:wght@100;300;400&display=swap" media="print" onload="this.media='all'" />
+
+    <!-- Fiche restaurant pour Google (données structurées) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "@id": "https://mimosanantes.netlify.app/#restaurant",
+      "name": "Mimosa",
+      "alternateName": "Mimosa Nantes – Brunch & Pâtisseries",
+      "description": "Restaurant brunch et pâtisseries maison à Nantes centre, rue Fénelon (tram Commerce). Produits frais et locaux, brunch servi 7j/7.",
+      "url": "https://mimosanantes.netlify.app/",
+      "image": "https://mimosanantes.netlify.app/og-image.jpg",
+      "logo": "https://mimosanantes.netlify.app/logo512.png",
+      "telephone": "+33749986884",
+      "priceRange": "€€",
+      "servesCuisine": ["Brunch", "Pâtisserie", "Café"],
+      "acceptsReservations": true,
+      "hasMenu": "https://mimosanantes.netlify.app/menu.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2 bis Rue Fénelon",
+        "addressLocality": "Nantes",
+        "postalCode": "44000",
+        "addressRegion": "Pays de la Loire",
+        "addressCountry": "FR"
+      },
+      "geo": { "@type": "GeoCoordinates", "latitude": 47.217151, "longitude": -1.554026 },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Mimosa%202%20bis%20Rue%20F%C3%A9nelon%2044000%20Nantes",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "11:30",
+          "closes": "15:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/mimosanantes",
+        "https://www.facebook.com/people/Mimosa-Brunch-P%C3%A2tisseries/61574192960387/"
+      ]
+    }
+    </script>
   </head>
   <body>
-    <noscript>Vous devez activer JavaScript pour voir ce site.</noscript>
+    <noscript>
+      <h1>Mimosa – Brunch à Nantes</h1>
+      <p>Brunch et pâtisseries maison, 2 bis rue Fénelon, 44000 Nantes (tram Commerce). Ouvert tous les jours de 11h30 à 15h. Réservations : 07 49 98 68 84.</p>
+    </noscript>
     <div id="root"></div>
   </body>
 </html>

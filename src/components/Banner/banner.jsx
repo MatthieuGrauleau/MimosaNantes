@@ -22,7 +22,7 @@ function Banner() {
       <div className="overlay">
         <img 
           src={logo} 
-          alt="Logo Mimosa - Restaurant Brunch Nantes Bouffay" 
+          alt="Logo Mimosa - Restaurant Brunch Nantes centre" 
           className={`logo ${isLoaded ? 'animate-zoomIn' : 'invisible'}`}
           width="600"
           height="400"

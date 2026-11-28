@@ -1,0 +1,3 @@
+# Pages de l'application React : servies par index.html (sinon 404 en accès direct)
+/mentions-legales            /index.html   200
+/politique-confidentialite   /index.html   200
