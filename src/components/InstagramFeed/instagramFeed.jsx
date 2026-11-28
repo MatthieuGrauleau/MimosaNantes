@@ -13,9 +13,6 @@ function InstagramFeed() {
   // Intersection Observer pour charger uniquement quand visible
   const [feedRef, isFeedVisible] = useIntersectionObserver({ threshold: 0.1 });
 
-  // TOKEN SÉCURISÉ via variable d'environnement
-  const accessToken = process.env.REACT_APP_INSTAGRAM_TOKEN;
-
   const [lightboxOpen, setLightboxOpen] = useState(false);
   const [selectedMedia, setSelectedMedia] = useState(null);
 
@@ -55,17 +52,10 @@ function InstagramFeed() {
       setLoading(true);
       setError(null);
       
-      if (!accessToken) {
-        setError("Configuration manquante. Token Instagram non défini dans les variables d'environnement.");
-        setLoading(false);
-        return;
-      }
-
       try {
-        // 🚀 OPTIMISATION 2 : Limiter à 24 posts au lieu de tout charger
-        const response = await fetch(
-          `https://graph.instagram.com/me/media?fields=id,caption,media_type,media_url,thumbnail_url,permalink,timestamp,children{media_url,thumbnail_url,media_type}&access_token=${accessToken}&limit=24`
-        );
+        // Le token reste côté serveur : la fonction Netlify appelle Instagram pour nous
+        // (voir netlify/functions/instagram.mjs)
+        const response = await fetch("/.netlify/functions/instagram");
         
         const data = await response.json();
         
@@ -129,7 +119,7 @@ function InstagramFeed() {
     }
 
     fetchInstagramMedia();
-  }, [shouldLoad, accessToken]);
+  }, [shouldLoad]);
 
   const totalPages = Math.ceil(media.length / imagesPerPage);
   
